@@ -31,6 +31,7 @@ if ! wp user get "$WP_USER" --allow-root >/dev/null 2>&1; then
         --role=author --user_pass="$USER_PASSWORD"
 fi
 
-chown -R www-data:www-data /var/www/html
 exec "$@"
-php-fpm8.2 -F
+
+php-fpm8.2 -F 
+
