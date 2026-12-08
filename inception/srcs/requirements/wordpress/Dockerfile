@@ -8,8 +8,9 @@ RUN apt-get update \
  && curl -fsSL -o /usr/local/bin/wp \
       https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar \
  && chmod +x /usr/local/bin/wp \
- && mkdir -p /run/php /var/www/html \
  && rm -rf /var/lib/apt/lists/*
+
+RUN mkdir -p /run/php /var/www/html 
 
 RUN touch /var/log/php8.2-fpm.log
 RUN chown 1000:1000 /var/log/php8.2-fpm.log 
