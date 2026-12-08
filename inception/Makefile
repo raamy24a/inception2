@@ -33,7 +33,9 @@ clean: check
 	$(COMPOSE) down --rmi all
 
 fclean: check
-	docker compose -f srcs/docker-compose.yml up --build -d
+	$(COMPOSE) down --rmi all --volumes
+	sudo rm -rf $(DATA)
+
 re: fclean
 	$(MAKE) up
 
