@@ -10,18 +10,26 @@ Mariadb
 Wordpress
 Nginx
 
-Mariadb is a database 
+Mariadb is a free and open source database.
+Wordpress is a free and open source program that creates and manages websites
+Ngnix is a free and open source web server.
+
 ## Instructions
 Prerequisites, /etc/hosts line, creating .env and secrets, make.
 
 ## Project description
 ### Use of Docker and sources included
-What is in srcs/, one Dockerfile per service.
+in srcs/ there are all the requirments for the projects. 
+There is one the docker-compose.yml its a file that docker will read in wich there are instructions on how to run the multiple containers in your docker.
+and there is one Dockerfile per service it says what each container will do.
 ### Design choices
-Debian bookworm, healthchecks, secrets, one process per container.
+I decided to use Healthchecks instead of just pinging untill I get an answer from an other service because I heard its the cleaner way of checking if a container is up and running. Secrets are used to store all the passwords because its safer that way. 
 ### Virtual Machines vs Docker
+Virtual Machines are safer because they virtualise everything but this is what makes them slower than a docker that will just use the machine's core.
 ### Secrets vs Environment Variables
+Secrets are the things you really don't want out there so you put I put them in secret to keep it safe meanwhile Environement Variables are less critical.
 ### Docker Network vs Host Network
+
 ### Docker Volumes vs Bind Mounts
 
 ## Resources
