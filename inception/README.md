@@ -29,9 +29,9 @@ Virtual Machines are safer because they virtualise everything but this is what m
 ### Secrets vs Environment Variables
 Secrets are the things you really don't want out there so you put I put them in secret to keep it safe meanwhile Environement Variables are less critical.
 ### Docker Network vs Host Network
-
+Docker network is isolated per container so you can use the ports you want without it afecting the ports on the machine while if you use host network you have to be carefull to use ports that are unused so portability is harder.
 ### Docker Volumes vs Bind Mounts
-
+Both are persistant data but docker volume is managed by the docker daemon while bind mount is just a path on the host OS
 ## Resources
 Docker, Compose, NGINX, MariaDB, WordPress, WP-CLI documentation links.
 ### Use of AI
