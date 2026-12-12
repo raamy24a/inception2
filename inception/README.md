@@ -34,5 +34,6 @@ Docker network is isolated per container so you can use the ports you want witho
 Both are persistant data but docker volume is managed by the docker daemon while bind mount is just a path on the host OS
 ## Resources
 Docker, Compose, NGINX, MariaDB, WordPress, WP-CLI documentation links.
+The Goat Vicode.
 ### Use of AI
 Which tool, for which tasks, on which files, and how you verified it.
